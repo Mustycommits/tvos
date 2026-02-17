@@ -33,6 +33,8 @@ body {
 
 .flowers {
   position: relative;
+  align-items: center;
+  display: flex;
   transform: scale(0.9);
 }
 
@@ -986,3 +988,4 @@ body {
 }
 
 /*# sourceMappingURL=style.css.map */
+
